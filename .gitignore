@@ -185,7 +185,8 @@ cython_debug/
 tools/private_key.pem
 *.pem
 license.json
-pdf_merger/licensing/public_key.pem
+# The public key is not secret and is needed to build: keep it in git
+!pdf_merger/licensing/public_key.pem
 pdf_merger/licensing/private_key.pem
 
 # Build artifacts
